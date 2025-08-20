@@ -1,0 +1,43 @@
+body{
+    background-image:url(download.png);
+}
+.container .calculator{
+    border-color: black;
+    border: solid black;
+    border-radius: 20px;
+    border-width: 3px;
+    background-color: antiquewhite;
+    border-color: hsl(0, 0%, 0%);
+    background-origin: padding-box;
+    margin-left:510px;
+    margin-right: 510px;
+    margin-top: 40px;
+}
+input {
+    background-color: pink;
+    color:black;
+    width: 303px;
+    height:160px;
+    border-radius: 20px;
+    text-align: right;
+    font-size: 40px;
+}
+
+.container .calculator .button_operator{
+    background-color: white;
+    margin: 20px ;
+    border-radius: 100%;
+    font-size: 12px;
+
+}
+.container .calculator .button{
+    background-color: aqua;
+    margin: 25px ;
+     border-radius: 100%;
+}
+.equalBtn {  
+    border: solid black;
+    border-width:2px;
+    border-radius: 50% ;
+    margin-left: 20px;
+ }
